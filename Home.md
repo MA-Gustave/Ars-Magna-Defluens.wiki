@@ -1,1 +1,35 @@
-Welcome to the Ars-Magna-Defluens wiki!
+# Ars Magna Defluens Wiki
+
+**Ars Magna Defluens** is a local-first coordination studio for structured multilingual communication using **SemantiK Architect**, **GF WordBench**, the **Grammatical Framework (GF)** and its **Resource Grammar Library (RGL)**.
+
+> **Current implementation: v0.11.2 development candidate.** On **November 5, 2026**, French and English candidate PGFs compiled successfully with GF 3.12 on Windows; automated qualification returned **28/28 verified real-GF candidate realizations**, **14/14 semantic parity pairs**, **0 failed** and **0 blocked PGFs**. **Human linguistic reviews: 0. No RuntimeSets released or activated.**
+
+## Explore the project
+
+| Topic | Start here |
+|---|---|
+| First run on Windows | [[Getting Started]] |
+| Ecosystem and responsibilities | [[Architecture]] |
+| Structured communication editor | [[Semantic Studio]] and [[Composed Communications]] |
+| GF/RGL candidates | [[GF Candidates]] |
+| Real FR/EN qualification | [[Bilingual Qualification]] and [[Windows GF Validation]] |
+| Reports, human approval and integrity | [[Evidence and Review]] and [[Release Gates]] |
+| diK lexical handoff | [[Lexical Integration]] |
+| GF failures and missing PGFs | [[Troubleshooting]] |
+| Current scope and future direction | [[Roadmap]] and [[Version History]] |
+| Development and terminology | [[Contributing]] and [[FAQ]] |
+
+## A quick distinction
+
+A **compiled candidate** is not a language release. `PGF_BUILT_CANDIDATE_ONLY` confirms GF compilation; `REAL_GF_CANDIDATE_PASS` confirms technical candidate execution. **Neither verdict is human linguistic certification or authorization to publish a RuntimeSet.**
+
+The currently integrated candidate pipeline supports **six semantic operation families** in **French and English**, with up to **eight ordered statements**. A separate WordBench **15 × 14** development lab has 210 candidate probes, not 210 deployed SemantiK capabilities.
+
+## Repository links
+
+- [Source repository](https://github.com/MA-Gustave/Ars-Magna-Defluens)
+- [README](https://github.com/MA-Gustave/Ars-Magna-Defluens#readme)
+- [Full documentation index](https://github.com/MA-Gustave/Ars-Magna-Defluens/blob/main/docs/INDEX.md)
+- [Evidence record](https://github.com/MA-Gustave/Ars-Magna-Defluens/blob/main/docs/WINDOWS_GF_VALIDATION_2026_11_05.md)
+
+*Ars Magna Defluens* is the canonical name. *Ars Magna Lulli* is a legacy identifier.
