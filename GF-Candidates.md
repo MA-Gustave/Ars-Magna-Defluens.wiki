@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Orchestration locale de communication multilingue structurée avec SemantiK et WordBench; pas un lexique ni un moteur de compréhension. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # GF/RGL Candidate Compilation
 
 **GF WordBench** owns every candidate build. Defluens only invokes its public builder; SemantiK Architect supplies the grammatical profile and performs candidate realization.

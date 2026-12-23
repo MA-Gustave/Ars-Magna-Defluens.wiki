@@ -1,5 +1,9 @@
 # Release Gates and Status Semantics
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Defluens coordinates structured CommunicationRequest flows with SemantiK Architect and GF WordBench; it is not a semantic parser or a second dictionary. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 **Never equate a passing candidate test with a released language runtime.**
 
 | Status | What it establishes |

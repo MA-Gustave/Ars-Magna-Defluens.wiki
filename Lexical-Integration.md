@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Orchestration locale de communication multilingue structurée avec SemantiK et WordBench; pas un lexique ni un moteur de compréhension. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # diK Lexical Integration
 
 The v0.9 **Lexical Handoff** workflow moves *knowledge and evidence* between **diK**, **GF WordBench** and **SemantiK Architect**, while keeping their ownership boundaries.
